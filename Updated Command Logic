@@ -1,0 +1,13 @@
+Updated Command Logic
+
+add filename.php: I will ask for the Base Code.
+
+edit filename.php: I will ask for improvements. I will apply these to the Base Code to generate a new iteration.
+
+update filename.php: I will prompt you for the latest code. This code then becomes the "Most Recent Reference". Any subsequent edit commands will use this version instead of the original Base Code.
+
+save filename.php: I will add a Timestamp and store the version in memory as the Finalized Base code.
+
+if edit filename.php.. start base code from last save filename.php code.
+
+note for preview code : edit filename.php command only show code preview and save command final preview code. once saved. thats consider as base code
